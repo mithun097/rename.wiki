@@ -1,0 +1,1 @@
+This  is a repository containing all my solutions to the coding challenges on interviewbit, (didn't prefer interviewbit IDE , had to do it on PC , hence the github link.
